@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Chrono Courier.sln"
+    "dotnet.defaultSolution": "ChronoCourier.sln"
 }
